@@ -9,6 +9,7 @@ void main()
      printf("enter  number");
     scanf("%f",&n2);
     printf("enter 1 for sum,2 for sub,3 for multiplication,4 for division,5 for square root:");
+    scanf("%f",$choise);
     
     if(choise==1){
     sum=n1+n2;
