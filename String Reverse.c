@@ -2,7 +2,7 @@
 #include<string.h>
 int main(){
 
-    char name[50]="varshini";
+    char name[50]="name";
     int len=strlen(name);
         char name2[len];
     for(int i=len-1,j=0;i>=0;i--,j++){
